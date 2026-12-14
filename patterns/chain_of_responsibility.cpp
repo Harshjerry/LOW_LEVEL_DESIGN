@@ -20,6 +20,7 @@ public:
 
     virtual ~SupportHandler() = default;
 };
+
 class Executive : public SupportHandler {
 public:
     void handleRequest(int priority) override {
